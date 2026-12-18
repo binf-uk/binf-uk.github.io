@@ -1,0 +1,25 @@
+<!doctype html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" charset="UTF-8"/>
+  <title>Python Coders</title>
+</head>
+<body>
+  <div id="marked_out"></div>
+  <script src="https://cdn.jsdelivr.net/npm/marked/lib/marked.umd.js"></script>
+
+  <textarea id="md" hidden>
+Python Coders
+=============
+
+Want to learn the Python programming language? We can help. We do not help with assignments, homework or exams.
+
+
+  </textarea>
+  
+  <script>
+    document.getElementById('marked_out').innerHTML =
+      marked.parse(document.getElementById('md').value);
+  </script>
+</body>
+</html>

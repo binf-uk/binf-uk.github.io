@@ -40,14 +40,10 @@
       <p>BINF Link is a project developed by a BU MSc Internet of Things student. It aids nuerodivergent people who do not have full time care provision to connect with volunteer supporters in the local area. It uses Wireless Local Area Network (WLAN) technology as the communication backbone. Volunteers may also be neurodivergent themselves.</p>
       <p>The access points also operate as a webserver giving local information and raising awareness of neurodiversity. The webserver has other uses including supporting the persecuted church in China and evangelism activity of non-verbal people.</p>
       <p>BINF Link is currently undergoing range testing and field trails. A detailed report will be available soon.</p>
-      
-      <h2>Language Exchange</h2>
-      Learning a new language is a great way to improve your mental health. Learn with us in a casual and relaxed manner. We currently have volunteers to help you learn basic Mandarin, Cantonese, Korean, Vietnamese and English. As with all our activities, this is open to both students and non-students.
 
-      <h2> Events </h2>
-      Feel free to join any of the events below. All groups are open to all regardless of student status, nationality or whether you have an autism diagnosis or not.
-      <h3> Neurodiverse Academics</h3>
-      Most Saturdays at 1pm. <a href="https://maps.app.goo.gl/CPPWkjQGBX1PjDmS9">Starbucks, Lansdowne</a>. A peer support group for neurodiverse people in academia or interested in academia.
+    <div id="marked_out"></div>
+      
+      
       <h2> Homestay Accommodation </h2>
       If you are an international student looking for homestay accommodation, please contact us for more info. Our hosts are autism aware and are DBS checked.
       <h2>Raising Autism Awareness and Community Protection</h2>
@@ -62,6 +58,34 @@
       <h3><a href="volunteers.html">About our volunteers.</a></h3>
       <h3><a href="mhaware.html">Mental Health Awareness in Academia</a></h3>
       <h3><a href="bullying.html">Institutional Bullying and Abuse</a></h3>
+
+    <script src="https://cdn.jsdelivr.net/npm/marked/lib/marked.umd.js"></script>
+
+    <textarea id="md" hidden>
+Python Coders
+-------------
+
+Want to learn Python, find out more [here](python.html).
+
+Language Exchange
+-----------------
+
+Learning a new language is a great way to improve your mental health. Learn with us in a casual and relaxed manner. We currently have volunteers to help you learn basic Mandarin, Cantonese, Korean, Vietnamese and English. As with all our activities, this is open to both students and non-students.
+
+Events
+------
+
+Feel free to join any of the events below. All groups are open to all regardless of student status, nationality or whether you have an autism diagnosis or not.
+
+### Neurodiverse Academics
+
+Most Saturdays at 1pm. <a href="https://maps.app.goo.gl/x8Bvomn6CE4srCM6A">Starbucks, Richmond Hill</a>. A peer support group for neurodiverse people in academia or interested in academia.
+
+    </textarea>
+  
+    <script>
+      document.getElementById('marked_out').innerHTML = marked.parse(document.getElementById('md').value);
+    </script>
       
   </body>
 </html>
