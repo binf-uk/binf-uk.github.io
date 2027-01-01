@@ -1,0 +1,45 @@
+<!doctype html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" charset="UTF-8"/>
+  <title>BINF Link</title>
+</head>
+<body>
+  <div id="marked_out"></div>
+  <script src="https://cdn.jsdelivr.net/npm/marked/lib/marked.umd.js"></script>
+
+  <textarea id="md" hidden>
+BINF Link
+=========
+
+BINF Link uses Wireless Local Area Network (WLAN) technology as the communication backbone. Range testing has shown that the ESP8266 WeMos D1 mini modules used for BINF Link had a range of about 20 metres making it ideal for coffee shop use.
+
+Non-verbal Chat
+---------------
+
+BINF encourage in-person meetings and often meet in coffee shops and libraries. We understand that some people would prefer to use non-verbal communications yet still be physically present at meet ups. BINF Link will soon have a chat facility that will support simple messaging using the web browser on your mobile device or laptop.
+
+Other Potential Applications
+----------------------------
+
+* Supporting the persecuted church in China.
+* Allowing non-verbal people to participate in evangelism activities.
+* Awareness campaigning and silent demonstrations.
+* Societal resillience.
+
+History
+-------
+
+A BU MSc Internet of Things (IoT) student was considering the use of the ESP8266 to control an irrigation system. This had a captive portal to allow configuration of wifi connection to home networks. He soon realised that the captive portal could be used to display bible verses and operate as a form of e-tract, this was initially called '福音无线' meaning 'Gospel Wireless'.
+
+It was later renamed to 'BINF Link' when a feature was added to allow the remote configuration of the content of the captive portal page. This meant that it could now serve many uses beyond Christian evangelism and seemed to be a more viable MSc IoT course project.
+
+
+  </textarea>
+  
+  <script>
+    document.getElementById('marked_out').innerHTML =
+      marked.parse(document.getElementById('md').value);
+  </script>
+</body>
+</html>
